@@ -1,7 +1,0 @@
-{
-  "_note": "Ссылки для кнопок «Telegram» и «Написать в чат». Бот для отчётов (bot — ключ из @BotFather, reportChat — номер закрытой группы) заполняй только если хочешь получать отчёты; не выкладывай ключ в открытый репозиторий.",
-  "channel": "https://t.me/apprestore_ios",
-  "chat": "https://t.me/apprestore_ios",
-  "bot": "",
-  "reportChat": ""
-}
